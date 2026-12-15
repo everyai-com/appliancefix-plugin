@@ -1,0 +1,14 @@
+{
+  "name": "appliancefix",
+  "description": "ApplianceFix: Repair or replace appliances.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "appliancefix",
+      "source": "./",
+      "description": "Repair or replace appliances: repair or replace, typical repair costs, triage appliance symptom, compare technician quotes, draft service request."
+    }
+  ]
+}

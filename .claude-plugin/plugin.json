@@ -1,0 +1,32 @@
+{
+  "name": "appliancefix",
+  "version": "1.0.0",
+  "description": "Repair or replace appliances: repair or replace, typical repair costs, triage appliance symptom, compare technician quotes, draft service request.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://appliance-fix.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/appliancefix-plugin",
+  "license": "MIT",
+  "keywords": [
+    "appliance",
+    "compare",
+    "costs",
+    "draft",
+    "quotes",
+    "repair",
+    "replace",
+    "request",
+    "service",
+    "symptom",
+    "technician",
+    "triage",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "ApplianceFix",
+  "documentationUrl": "https://appliance-fix.magicteams.ai/",
+  "supportUrl": "https://appliance-fix.magicteams.ai/support",
+  "privacyPolicyUrl": "https://appliance-fix.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://appliance-fix.magicteams.ai/terms"
+}

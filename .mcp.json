@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appliancefix": {
+      "type": "http",
+      "url": "https://appliance-fix.magicteams.ai/mcp"
+    }
+  }
+}
