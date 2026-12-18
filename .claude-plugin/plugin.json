@@ -1,6 +1,6 @@
 {
   "name": "appliancefix",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Repair or replace appliances: repair or replace, typical repair costs, triage appliance symptom, compare technician quotes, draft service request.",
   "author": {
     "name": "Magicteams AI"
